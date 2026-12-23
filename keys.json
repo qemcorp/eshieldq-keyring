@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "registry": "eshieldq.azurecr.io",
+  "keys": [
+    {
+      "id": "distribution-0001",
+      "file": "eshieldq-0001.pub",
+      "algorithm": "ECDSA P-256 with SHA-256",
+      "sha256": "ba8e3061a76fc993c3dbd6599b76fc6002b37bbc1e1345fa3166f86d485871b5",
+      "status": "active",
+      "valid_from": "2026-12-20",
+      "valid_until": null
+    }
+  ]
+}
