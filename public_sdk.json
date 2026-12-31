@@ -1,0 +1,44 @@
+{
+  "_comment": "Provenance and delta declaration for this published tree. `verified_id` is the sha256 of the release asset, or the tag's commit OID for a git-tag artifact, as verified against the publisher's SHA256SUMS and against the recorded first-observation digest. `files` declares what was published unchanged, what was stripped, and what was generated. Nothing here is hand-written.",
+  "artifact": "eshieldq-keyring",
+  "shape": "git-tag",
+  "version": "1.1.1",
+  "release_tag": "keyring/v1.1.1",
+  "verified_id": "3aa78b76cc68d834c9eaf27a79e42b281ce0ddd8",
+  "public_repo": "qemcorp/eshieldq-keyring",
+  "staged_utc": "2026-12-31T08:12:51Z",
+  "source_files": [
+    "LICENSE.md",
+    "README.md",
+    "eshieldq-0001.pub",
+    "eshieldq-pqc-0001.pub",
+    "keys.json",
+    "kustomization.yaml"
+  ],
+  "files": {
+    "VERBATIM": {
+      "LICENSE.md": {
+        "sha256": "4865bb904c7079c753e43c54ee9b5699ec357e9f2ec9aa83057450983d713b58"
+      },
+      "README.md": {
+        "sha256": "8f868caf46fe7c0fea97ef232d8dff210109b050191ca7d6149fbe622cad94ea"
+      },
+      "eshieldq-0001.pub": {
+        "sha256": "9d2c2e84bec1456173bb1ebcc9b55d1e75a5de9b6e59ddad8eb2cf48dc4cdbf3"
+      },
+      "eshieldq-pqc-0001.pub": {
+        "sha256": "c59daca1fd3799bf403f29016db1981eb83ce2649e1bd5274284d39934a138cb"
+      },
+      "keys.json": {
+        "sha256": "5270f609e91bab713292cee4a6528a80c5cd0d683a1903f7ab656506bfb6efad"
+      }
+    },
+    "REMOVED": [
+      "kustomization.yaml"
+    ],
+    "GENERATED": [
+      "SECURITY.md",
+      "public_sdk.json"
+    ]
+  }
+}
